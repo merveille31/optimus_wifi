@@ -1,0 +1,476 @@
+2025-08-01 00:02:46,042 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-01 00:02:46,043 INFO WiFiPredictor initialisé avec succès
+2025-08-01 00:02:46,044 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-01 00:03:23,440 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-01 00:03:23,440 INFO WiFiPredictor initialisé avec succès
+2025-08-01 00:03:23,442 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-01 00:19:57,585 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-01 00:19:57,585 INFO WiFiPredictor initialisé avec succès
+2025-08-01 00:19:57,587 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-01 00:20:02,072 ERROR Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-01 00:20:02,075 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-01 00:20:20,595 ERROR Exception on /docs [GET]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-01 00:20:20,596 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-01 00:20:20,909 ERROR Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-01 00:20:20,912 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-01 00:43:31,099 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-01 00:46:24,508 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-01 00:46:25,637 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-01 00:46:32,704 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-01 00:47:50,002 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-03 16:47:04,852 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 16:47:04,852 INFO WiFiPredictor initialisé avec succès
+2025-08-03 16:47:04,854 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 16:48:18,185 ERROR Exception on /docs [GET]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 16:48:18,218 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 16:48:18,306 ERROR Exception on /favicon.ico [GET]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 16:48:18,307 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 16:52:44,731 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 16:52:44,732 INFO WiFiPredictor initialisé avec succès
+2025-08-03 16:52:44,733 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 17:05:31,818 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:05:31,829 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:05:37,450 ERROR Exception on /model/info [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:05:37,452 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:05:54,710 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:05:54,712 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:05:56,800 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:05:56,805 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:17,433 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:17,438 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:17,697 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:17,701 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:17,758 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:17,759 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:18,007 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:18,008 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:25,838 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:25,839 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:27,035 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:27,036 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:27,300 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:27,301 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:27,518 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:27,519 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:56,182 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:56,186 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:06:57,440 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 17:06:57,443 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 17:21:43,121 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 17:21:43,122 INFO WiFiPredictor initialisé avec succès
+2025-08-03 17:21:43,123 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 18:29:31,077 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-03 18:31:12,480 ERROR Erreur prédiction: Type invalide pour snr
+2025-08-03 18:42:13,123 ERROR Erreur prédiction: Type invalide pour snr
+2025-08-03 18:43:20,926 ERROR Erreur prédiction: Type invalide pour snr
+2025-08-03 18:44:07,383 ERROR Erreur prédiction: Type invalide pour snr
+2025-08-03 18:47:39,081 ERROR Erreur prédiction: Type invalide pour traffic_upload
+2025-08-03 18:48:07,340 ERROR Erreur prédiction: Type invalide pour traffic_upload
+2025-08-03 18:48:08,734 ERROR Erreur prédiction: Type invalide pour traffic_upload
+2025-08-03 18:48:11,847 ERROR Erreur prédiction: Type invalide pour traffic_upload
+2025-08-03 18:50:44,820 ERROR Erreur prédiction: columns are missing: {'frequency', 'signal_quality', 'packet_loss', 'traffic_ratio', 'traffic_type', 'network_score', 'channel', 'auth_failures', 'device_age', 'protocol', 'session_duration', 'auth_time', 'latency', 'hour', 'traffic_total'}
+2025-08-03 18:54:44,732 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 18:54:44,739 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 18:59:41,911 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 247, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 118, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 18:59:41,917 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 19:04:21,532 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 19:04:21,533 INFO WiFiPredictor initialisé avec succès
+2025-08-03 19:04:21,534 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 19:04:39,023 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 253, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 124, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 19:04:39,026 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 19:05:04,997 ERROR Exception on /prediction [OPTIONS]
+Traceback (most recent call last):
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1511, in wsgi_app
+    response = self.full_dispatch_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 919, in full_dispatch_request
+    rv = self.handle_user_exception(e)
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask_cors\extension.py", line 176, in wrapped_function
+    return cors_after_request(app.make_response(f(*args, **kwargs)))
+                                                ~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 915, in full_dispatch_request
+    rv = self.preprocess_request()
+  File "D:\Wifi_Optimis\env\Lib\site-packages\flask\app.py", line 1291, in preprocess_request
+    rv = self.ensure_sync(before_func)()
+  File "D:\Wifi_Optimis\app.py", line 253, in check_auth
+    if not APISecurity.validate_api_key(request.headers):
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Wifi_Optimis\app.py", line 124, in validate_api_key
+    return secrets.compare_digest(api_key, valid_key) if valid_key else False
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand types(s) or combination of types: 'NoneType' and 'str'
+2025-08-03 19:05:04,998 ERROR Erreur interne: 500 Internal Server Error: The server encountered an internal error and was unable to complete your request. Either the server is overloaded or there is an error in the application.
+2025-08-03 19:08:24,206 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 19:08:24,207 INFO WiFiPredictor initialisé avec succès
+2025-08-03 19:08:24,210 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 19:08:40,749 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-03 19:10:35,163 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 19:10:35,163 INFO WiFiPredictor initialisé avec succès
+2025-08-03 19:10:35,165 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 19:11:23,629 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 19:11:23,630 INFO WiFiPredictor initialisé avec succès
+2025-08-03 19:11:23,633 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 19:11:35,611 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-03 19:11:59,274 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-03 19:12:18,936 ERROR Erreur prédiction: Type invalide pour rssi
+2025-08-03 19:15:54,383 INFO Modèle chargé avec succès: modeles\optimus1.joblib
+2025-08-03 19:15:54,384 INFO WiFiPredictor initialisé avec succès
+2025-08-03 19:15:54,385 INFO Démarrage de l'API WiFi Optimus sur 0.0.0.0:5000
+2025-08-03 19:16:08,477 INFO Prédiction réussie: block_user (confiance: 0.84)
+2025-08-03 19:22:12,259 INFO Prédiction réussie: block_user (confiance: 0.86)
+2025-08-03 19:24:15,443 INFO Prédiction réussie: block_user (confiance: 0.83)
+2025-08-03 19:25:32,288 INFO Prédiction réussie: block_user (confiance: 0.84)
